@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700&family=Noticia+Text:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --pinkBold: #ddb7ab;
+  --pink: #efd9d1;
+  --gray: #f4eeed;
+  --grayBold: #999b84;
+  --white: #ffffff;
+  --dark: #3a3a3a;
+  --danger: #c0392b;
+  --success: #7dab8e;
+  --warning: #e0b97a;
+
+  --fontPrin: "Mulish", sans-serif;
+  --fontSec: "Noticia Text", serif;
+
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fontPrin);
+  background-color: var(--gray);
+  color: var(--dark);
+  font-size: 15px;
+}
+
+h1, h2, h3 {
+  font-family: var(--fontSec);
+  color: var(--dark);
+}
+
+input, select, textarea {
+  font-family: var(--fontPrin);
+  font-size: 14px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--pinkBold);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  color: var(--dark);
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--grayBold);
+}
+
+button {
+  font-family: var(--fontPrin);
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background-color: var(--pinkBold);
+  color: var(--white);
+}
+
+.btn-secondary {
+  background-color: var(--gray);
+  color: var(--dark);
+  border: 1.5px solid var(--pinkBold);
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  color: var(--white);
+}
+
+.btn-success {
+  background-color: var(--success);
+  color: var(--white);
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-pendiente  { background: #fdecea; color: #c0392b; }
+.badge-en_proceso { background: #fef9e7; color: #e0b97a; }
+.badge-listo      { background: #eafaf1; color: #7dab8e; }
+.badge-entregado  { background: #eaf0fb; color: #5b84c4; }
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--grayBold);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.page-header h1 {
+  font-size: 26px;
+}

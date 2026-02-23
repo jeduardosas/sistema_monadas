@@ -1,0 +1,277 @@
+/* Lista de pedidos */
+.pedidos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.filtros-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filtros-bar input,
+.filtros-bar select {
+  width: auto;
+  min-width: 180px;
+}
+
+.tabla-pedidos {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.tabla-pedidos table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabla-pedidos th {
+  background: var(--gray);
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--grayBold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--pink);
+}
+
+.tabla-pedidos td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray);
+  color: var(--dark);
+  vertical-align: middle;
+}
+
+.tabla-pedidos tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-pedidos tbody tr:hover td {
+  background: var(--gray);
+  cursor: pointer;
+}
+
+.tabla-pedidos .acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.tabla-pedidos .acciones button {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.sin-pedidos {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--grayBold);
+}
+
+.sin-pedidos p {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+/* Totales */
+.totales-bar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.total-chip {
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 12px 20px;
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.total-chip span:first-child {
+  color: var(--grayBold);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.total-chip span:last-child {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--dark);
+  font-family: var(--fontSec);
+}
+
+/* Detalle del pedido */
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.detalle-seccion {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.detalle-seccion h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--pink);
+}
+
+.detalle-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--gray);
+  font-size: 14px;
+  gap: 12px;
+}
+
+.detalle-row:last-child {
+  border-bottom: none;
+}
+
+.detalle-row span:first-child {
+  color: var(--grayBold);
+  font-weight: 600;
+  min-width: 140px;
+}
+
+.detalle-row span:last-child {
+  color: var(--dark);
+  text-align: right;
+}
+
+.detalle-acciones {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.estatus-select {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+.estatus-select label {
+  margin: 0;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.estatus-select select {
+  width: auto;
+  min-width: 200px;
+}
+
+.datos-evento-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.cargando-detalle {
+  text-align: center;
+  padding: 80px;
+  color: var(--grayBold);
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .totales-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .filtros-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filtros-bar input,
+  .filtros-bar select {
+    width: 100%;
+    min-width: unset;
+  }
+
+  /* Tabla con scroll horizontal */
+  .tabla-pedidos {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tabla-pedidos table {
+    min-width: 700px;
+  }
+
+  /* Detalle del pedido */
+  .detalle-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .detalle-acciones {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .detalle-acciones button {
+    flex: 1;
+    min-width: 120px;
+    font-size: 13px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .estatus-select {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .estatus-select select,
+  .estatus-select input {
+    width: 100%;
+  }
+
+  .datos-evento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+  }
+}
